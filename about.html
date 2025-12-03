@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Tentang Kami - DPPMB</title>
+  <meta name="description" content="Tentang Dewan Perniagaan dan Perusahaan Melayu Brunei (DPPMB) - Brunei Malay Chamber of Commerce and Industry, ditubuhkan pada tahun 1964.">
+  <meta name="keywords" content="DPPMB, Dewan Perniagaan dan Perusahaan Melayu Brunei, Brunei Malay Chamber of Commerce, sejarah DPPMB">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Custom Page Animations -->
+  <style>
+    /* ==================== GLOBAL ANIMATIONS ==================== */
+    :root {
+      --animation-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+      --animation-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+      --animation-elastic: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      --glass-bg: rgba(255, 255, 255, 0.1);
+      --glass-border: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Floating animation */
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* Pulse glow animation */
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 20px rgba(var(--accent-color-rgb, 232, 69, 69), 0.3); }
+      50% { box-shadow: 0 0 40px rgba(var(--accent-color-rgb, 232, 69, 69), 0.6); }
+    }
+
+    /* Shimmer effect */
+    @keyframes shimmer {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* Rotate gradient */
+    @keyframes rotateGradient {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Count up animation helper */
+    @keyframes countPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    /* ==================== PAGE TITLE SECTION ==================== */
+    .page-title.accent-background {
+      position: relative;
+      overflow: hidden;
+      padding: 80px 0;
+      background: linear-gradient(135deg, var(--accent-color, #e84545) 0%, #1a1a2e 100%);
+    }
+
+    .page-title::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 50%);
+      animation: rotateGradient 20s linear infinite;
+    }
+
+    .page-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 100px;
+      background: linear-gradient(to top, rgba(255,255,255,0.05), transparent);
+    }
+
+    .page-title h1 {
+      position: relative;
+      z-index: 2;
+      font-size: 3.5rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      background: linear-gradient(90deg, #fff, rgba(255,255,255,0.7), #fff);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmer 3s linear infinite;
+    }
+
+    .page-title .breadcrumbs {
+      position: relative;
+      z-index: 2;
+    }
+
+    .page-title .breadcrumbs ol {
+      background: var(--glass-bg);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--glass-border);
+      border-radius: 50px;
+      padding: 10px 25px;
+    }
+
+    .page-title .breadcrumbs a {
+      color: rgba(255,255,255,0.8);
+      transition: all 0.3s ease;
+    }
+
+    .page-title .breadcrumbs a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px rgba(255,255,255,0.5);
+    }
+
+    /* Floating particles in page title */
+    .page-title .particle {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 50%;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .page-title .particle:nth-child(1) { left: 10%; top: 20%; animation-delay: 0s; }
+    .page-title .particle:nth-child(2) { left: 20%; top: 60%; animation-delay: 1s; width: 15px; height: 15px; }
+    .page-title .particle:nth-child(3) { left: 70%; top: 30%; animation-delay: 2s; }
+    .page-title .particle:nth-child(4) { left: 80%; top: 70%; animation-delay: 3s; width: 8px; height: 8px; }
+    .page-title .particle:nth-child(5) { left: 50%; top: 80%; animation-delay: 4s; width: 12px; height: 12px; }
+
+    /* ==================== ABOUT SECTION ==================== */
+    #about {
+      position: relative;
+      overflow: hidden;
+    }
+
+    #about::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(var(--accent-color-rgb, 232, 69, 69), 0.05) 0%, transparent 70%);
+      border-radius: 50%;
+      transform: translate(30%, -30%);
+    }
+
+    .about-image-wrapper {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 25px 80px rgba(0,0,0,0.15);
+      transition: all 0.5s var(--animation-smooth);
+    }
+
+    .about-image-wrapper::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(var(--accent-color-rgb, 232, 69, 69), 0.2) 0%, transparent 50%);
+      z-index: 1;
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+
+    .about-image-wrapper:hover::before {
+      opacity: 1;
+    }
+
+    .about-image-wrapper:hover {
+      transform: scale(1.02) rotate(1deg);
+      box-shadow: 0 35px 100px rgba(0,0,0,0.2);
+    }
+
+    .about-image-wrapper img {
+      width: 100%;
+      height: auto;
+      transition: transform 0.7s var(--animation-smooth);
+    }
+
+    .about-image-wrapper:hover img {
+      transform: scale(1.1);
+    }
+
+    .about-image-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      width: 120px;
+      height: 120px;
+      background: linear-gradient(135deg, var(--accent-color, #e84545), #ff6b6b);
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      z-index: 2;
+      box-shadow: 0 10px 40px rgba(var(--accent-color-rgb, 232, 69, 69), 0.4);
+      animation: pulseGlow 3s ease-in-out infinite;
+    }
+
+    .about-image-badge .year {
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .about-image-badge .label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Stats Cards */
+    .stat-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+      transition: all 0.4s var(--animation-elastic);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-color, #e84545), #ff6b6b);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s var(--animation-smooth);
+    }
+
+    .stat-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .stat-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+    }
+
+    .stat-card .stat-icon {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto 15px;
+      background: linear-gradient(135deg, rgba(var(--accent-color-rgb, 232, 69, 69), 0.1), rgba(var(--accent-color-rgb, 232, 69, 69), 0.05));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s var(--animation-bounce);
+    }
+
+    .stat-card:hover .stat-icon {
+      transform: rotateY(180deg);
+      background: linear-gradient(135deg, var(--accent-color, #e84545), #ff6b6b);
+    }
+
+    .stat-card .stat-icon i {
+      font-size: 24px;
+      color: var(--accent-color, #e84545);
+      transition: color 0.4s ease;
+    }
+
+    .stat-card:hover .stat-icon i {
+      color: #fff;
+    }
+
+    .stat-card .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #1a1a2e;
+      line-height: 1;
+      margin-bottom: 5px;
+    }
+
+    .stat-card .stat-label {
+      font-size: 0.85rem;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Mobile styles for stat cards - 2x2 grid */
+    @media (max-width: 768px) {
+      .stats-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .stats-row > div {
+        flex: 0 0 calc(50% - 6px);
+        max-width: calc(50% - 6px);
+        padding: 0;
+      }
+
+      .stat-card {
+        padding: 15px 10px;
+        border-radius: 12px;
+      }
+
+      .stat-card .stat-icon {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 10px;
+      }
+
+      .stat-card .stat-icon i {
+        font-size: 18px;
+      }
+
+      .stat-card .stat-number {
+        font-size: 1.5rem;
+        margin-bottom: 3px;
+      }
+
+      .stat-card .stat-label {
+        font-size: 0.65rem;
+        letter-spacing: 0.5px;
+      }
+
+      .stat-card:hover {
+        transform: translateY(-5px);
+      }
+    }
+
+    /* About content styling */
+    .about-content h3 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 20px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .about-content h3::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-color, #e84545), #ff6b6b);
+      border-radius: 2px;
+    }
+
+    .about-content .lead-text {
+      font-size: 1.2rem;
+      color: var(--accent-color, #e84545);
+      font-style: italic;
+      margin-bottom: 20px;
+      padding-left: 20px;
+      border-left: 3px solid var(--accent-color, #e84545);
+    }
+
+    /* ==================== HISTORY TIMELINE ==================== */
+    .timeline-container {
+      position: relative;
+      padding: 40px 0;
+    }
+
+    .timeline-container::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(to bottom, var(--accent-color, #e84545), #ff6b6b, var(--accent-color, #e84545));
+      transform: translateX(-50%);
+      border-radius: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .timeline-container::before {
+        left: 30px;
+      }
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 50px;
+      width: 50%;
+      padding: 0 50px;
+    }
+
+    .timeline-item:nth-child(odd) {
+      left: 0;
+      text-align: right;
+    }
+
+    .timeline-item:nth-child(even) {
+      left: 50%;
+      text-align: left;
+    }
+
+    @media (max-width: 768px) {
+      .timeline-item,
+      .timeline-item:nth-child(odd),
+      .timeline-item:nth-child(even) {
+        width: 100%;
+        left: 0;
+        text-align: left;
+        padding-left: 80px;
+        padding-right: 20px;
+      }
+    }
+
+    .timeline-dot {
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      background: #fff;
+      border: 4px solid var(--accent-color, #e84545);
+      border-radius: 50%;
+      top: 20px;
+      z-index: 2;
+      transition: all 0.4s var(--animation-bounce);
+    }
+
+    .timeline-item:nth-child(odd) .timeline-dot {
+      right: -12px;
+    }
+
+    .timeline-item:nth-child(even) .timeline-dot {
+      left: -12px;
+    }
+
+    @media (max-width: 768px) {
+      .timeline-item .timeline-dot,
+      .timeline-item:nth-child(odd) .timeline-dot,
+      .timeline-item:nth-child(even) .timeline-dot {
+        left: 18px;
+        right: auto;
+      }
+    }
+
+    .timeline-item:hover .timeline-dot {
+      transform: scale(1.5);
+      background: var(--accent-color, #e84545);
+      box-shadow: 0 0 20px rgba(var(--accent-color-rgb, 232, 69, 69), 0.5);
+    }
+
+    .timeline-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      position: relative;
+      transition: all 0.5s var(--animation-smooth);
+      overflow: hidden;
+    }
+
+    .timeline-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(var(--accent-color-rgb, 232, 69, 69), 0.05), transparent);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .timeline-card:hover::before {
+      opacity: 1;
+    }
+
+    .timeline-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 80px rgba(0,0,0,0.15);
+    }
+
+    .timeline-card .timeline-year {
+      display: inline-block;
+      padding: 8px 20px;
+      background: linear-gradient(135deg, var(--accent-color, #e84545), #ff6b6b);
+      color: #fff;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+      margin-left: 60px;
+      box-shadow: 0 5px 20px rgba(var(--accent-color-rgb, 232, 69, 69), 0.3);
+    }
+
+    .timeline-card h4 {
+      color: #1a1a2e;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .timeline-card p {
+      color: #666;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .timeline-card .timeline-icon {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 50px;
+      height: 50px;
+      background: rgba(var(--accent-color-rgb, 232, 69, 69), 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.4s var(--animation-bounce);
+    }
+
+    /* Move icon to right for even timeline items (Era Perkembangan) */
+    .timeline-item:nth-child(even) .timeline-icon {
+      left: auto;
+      right: 20px;
+    }
+
+    .timeline-item:nth-child(even) .timeline-year {
+      margin-left: 0;
+      margin-right: 60px;
+    }
+
+    .timeline-card:hover .timeline-icon {
+      transform: rotate(360deg) scale(1.1);
+      background: var(--accent-color, #e84545);
+    }
+
+    .timeline-card .timeline-icon i {
+      font-size: 20px;
+      color: var(--accent-color, #e84545);
+      transition: color 0.4s ease;
+    }
+
+    .timeline-card:hover .timeline-icon i {
+      color: #fff;
+    }
+
+    /* ==================== PROGRAMS SECTION ==================== */
+    .program-card {
+      position: relative;
+      height: 400px;
+      border-radius: 24px;
+      cursor: pointer;
+      perspective: 1000px;
+    }
+
+    .program-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.8s var(--animation-smooth);
+      transform-style: preserve-3d;
+    }
+
+    .program-card:hover .program-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .program-card-front,
+    .program-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 24px;
+      overflow: hidden;
+    }
+
+    .program-card-front {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      z-index: 2;
+      transform: rotateY(0deg);
+    }
+
+    .program-card-back {
+      background: linear-gradient(135deg, var(--accent-color, #e84545) 0%, #ff6b6b 100%);
+      transform: rotateY(180deg);
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 40px;
+      color: #fff;
+    }
+
+    .program-card-front .program-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.3;
+      background-size: cover;
+      background-position: center;
+      transition: all 0.5s ease;
+    }
+
+    .program-card:hover .program-bg {
+      transform: scale(1.1);
+      opacity: 0.2;
+    }
+
+    .program-card-front .program-content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 40px;
+      color: #fff;
+    }
+
+    .program-card .program-icon {
+      width: 80px;
+      height: 80px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      transition: all 0.4s var(--animation-elastic);
+    }
+
+    .program-card:hover .program-icon {
+      transform: scale(1.1) rotate(10deg);
+    }
+
+    .program-card .program-icon i {
+      font-size: 32px;
+      color: var(--accent-color, #e84545);
+    }
+
+    .program-card-front h4 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .program-card-front .program-teaser {
+      font-size: 0.95rem;
+      opacity: 0.8;
+      line-height: 1.6;
+    }
+
+    .program-card-front .flip-hint {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      opacity: 0.6;
+    }
+
+    .program-card-front .flip-hint i {
+      animation: bounce 2s infinite;
+    }
+
+    .program-card-back h4 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .program-card-back p {
+      font-size: 1rem;
+      line-height: 1.8;
+      opacity: 0.95;
+      margin-bottom: 25px;
+    }
+
+    .program-card-back .program-features {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .program-card-back .program-features li {
+      padding: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+
+    .program-card-back .program-features li i {
+      width: 24px;
+      height: 24px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+    }
+
+    /* ==================== SECTION TITLES ==================== */
+    .section-title h2 {
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title h2::before,
+    .section-title h2::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      width: 50px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-color, #e84545), transparent);
+    }
+
+    .section-title h2::before {
+      right: calc(100% + 20px);
+      background: linear-gradient(90deg, transparent, var(--accent-color, #e84545));
+    }
+
+    .section-title h2::after {
+      left: calc(100% + 20px);
+    }
+  </style>
+</head>
+
+<body class="about-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <img src="assets/img/dppmb_logo.png" alt="" style="max-height: 60px;">
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="businesses.html">Businesses</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="https://www.facebook.com/dppmbrunei" class="facebook"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/dppmbrunei/" class="instagram"><i class="bi bi-instagram"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title accent-background">
+      <!-- Floating Particles -->
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0" data-aos="fade-right" data-aos-duration="1000">Tentang Kami</h1>
+        <nav class="breadcrumbs" data-aos="fade-left" data-aos-duration="1000">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Tentang Kami</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Siapa Kami</h2>
+          <p>Mengenali Dewan Perniagaan dan Perusahaan Melayu Brunei</p>
+        </div>
+
+        <div class="row gy-5 align-items-center">
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
+            <div class="about-image-wrapper">
+              <img src="assets/img/about.jpg" class="img-fluid" alt="DPPMB">
+              <div class="about-image-badge">
+                <span class="year">1964</span>
+                <span class="label">Ditubuhkan</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="about-content">
+              <h3>Brunei Malay Chamber of Commerce and Industry</h3>
+              <p class="lead-text">Suara rasmi komuniti perniagaan Melayu di Negara Brunei Darussalam sejak lebih enam dekad.</p>
+              <p>DPPMB merupakan organisasi bukan keuntungan yang berdedikasi untuk mempromosikan, melindungi, dan memajukan kepentingan usahawan dan peniaga Melayu Brunei. Kami berfungsi sebagai jambatan antara komuniti perniagaan dan pihak kerajaan.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Stats Row -->
+        <div class="row gy-4 mt-5 stats-row">
+          <div class="col-lg-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="bi bi-building"></i>
+              </div>
+              <div class="stat-number" data-count="500">500+</div>
+              <div class="stat-label">Ahli Berdaftar</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="bi bi-calendar-check"></i>
+              </div>
+              <div class="stat-number" data-count="60">60+</div>
+              <div class="stat-label">Tahun Berkhidmat</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="bi bi-trophy"></i>
+              </div>
+              <div class="stat-number" data-count="100">100+</div>
+              <div class="stat-label">Program Dianjurkan</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6" data-aos="zoom-in" data-aos-delay="400">
+            <div class="stat-card">
+              <div class="stat-icon">
+                <i class="bi bi-globe"></i>
+              </div>
+              <div class="stat-number" data-count="10">10+</div>
+              <div class="stat-label">Rakan Strategik</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Mission & Vision Section -->
+    <section id="mission-vision" class="section light-background">
+
+      <style>
+        .vision-mission-card {
+          position: relative;
+          border-radius: 20px;
+          overflow: hidden;
+          min-height: 350px;
+          cursor: pointer;
+          box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+          transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .vision-mission-card:hover {
+          transform: translateY(-10px) scale(1.02);
+          box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+        }
+
+        .vision-mission-card .card-image {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background-size: cover;
+          background-position: center;
+          transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .vision-mission-card:hover .card-image {
+          transform: scale(1.1);
+          filter: brightness(0.4);
+        }
+
+        .vision-mission-card .card-overlay {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: linear-gradient(135deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.3) 100%);
+          transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .vision-mission-card:hover .card-overlay {
+          background: linear-gradient(135deg, rgba(var(--accent-color-rgb, 232, 69, 69), 0.85) 0%, rgba(0, 0, 0, 0.8) 100%);
+        }
+
+        .vision-mission-card .card-content {
+          position: relative;
+          z-index: 2;
+          padding: 40px;
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+          color: #fff;
+        }
+
+        .vision-mission-card .card-icon {
+          width: 70px;
+          height: 70px;
+          border-radius: 50%;
+          background: rgba(255, 255, 255, 0.2);
+          backdrop-filter: blur(10px);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 20px;
+          transition: all 0.4s ease;
+        }
+
+        .vision-mission-card:hover .card-icon {
+          background: #fff;
+          transform: rotate(360deg);
+        }
+
+        .vision-mission-card .card-icon i {
+          font-size: 28px;
+          color: #fff;
+          transition: all 0.4s ease;
+        }
+
+        .vision-mission-card:hover .card-icon i {
+          color: var(--accent-color, #e84545);
+        }
+
+        .vision-mission-card .card-title {
+          font-size: 28px;
+          font-weight: 700;
+          margin-bottom: 15px;
+          transition: all 0.3s ease;
+        }
+
+        .vision-mission-card .card-summary {
+          font-size: 16px;
+          opacity: 0.9;
+          line-height: 1.6;
+          transition: all 0.4s ease;
+        }
+
+        .vision-mission-card .card-details {
+          max-height: 0;
+          overflow: hidden;
+          opacity: 0;
+          transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .vision-mission-card:hover .card-details {
+          max-height: 400px;
+          opacity: 1;
+          margin-top: 20px;
+        }
+
+        .vision-mission-card .card-details ul {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+        }
+
+        .vision-mission-card .card-details li {
+          padding: 10px 0;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+          display: flex;
+          align-items: center;
+          transform: translateX(-20px);
+          opacity: 0;
+          transition: all 0.3s ease;
+        }
+
+        .vision-mission-card:hover .card-details li {
+          transform: translateX(0);
+          opacity: 1;
+        }
+
+        .vision-mission-card:hover .card-details li:nth-child(1) { transition-delay: 0.1s; }
+        .vision-mission-card:hover .card-details li:nth-child(2) { transition-delay: 0.15s; }
+        .vision-mission-card:hover .card-details li:nth-child(3) { transition-delay: 0.2s; }
+        .vision-mission-card:hover .card-details li:nth-child(4) { transition-delay: 0.25s; }
+        .vision-mission-card:hover .card-details li:nth-child(5) { transition-delay: 0.3s; }
+
+        .vision-mission-card .card-details li:last-child {
+          border-bottom: none;
+        }
+
+        .vision-mission-card .card-details li i {
+          margin-right: 12px;
+          color: var(--accent-color, #e84545);
+          background: rgba(255, 255, 255, 0.9);
+          width: 24px;
+          height: 24px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 12px;
+        }
+
+        .vision-mission-card .hover-hint {
+          position: absolute;
+          bottom: 20px;
+          right: 20px;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 14px;
+          opacity: 0.7;
+          transition: all 0.3s ease;
+        }
+
+        .vision-mission-card:hover .hover-hint {
+          opacity: 0;
+        }
+
+        .vision-mission-card .hover-hint i {
+          animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+          0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+          40% { transform: translateY(-5px); }
+          60% { transform: translateY(-3px); }
+        }
+      </style>
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Visi & Misi</h2>
+        <p>Hala tuju dan matlamat organisasi kami</p>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="vision-mission-card">
+              <div class="card-image" style="background-image: url('assets/img/about.jpg');"></div>
+              <div class="card-overlay"></div>
+              <div class="card-content">
+                <div class="card-icon">
+                  <i class="bi bi-eye"></i>
+                </div>
+                <h3 class="card-title">Visi Kami</h3>
+                <p class="card-summary">Menjadi organisasi terkemuka dalam memperkasakan usahawan dan peniaga Melayu Brunei.</p>
+                <div class="card-details">
+                  <ul>
+                    <li><i class="bi bi-check"></i>Kejayaan ekonomi yang mampan</li>
+                    <li><i class="bi bi-check"></i>Daya saing di peringkat nasional</li>
+                    <li><i class="bi bi-check"></i>Pengiktirafan antarabangsa</li>
+                    <li><i class="bi bi-check"></i>Pembangunan usahawan holistik</li>
+                  </ul>
+                </div>
+                <div class="hover-hint">
+                  <span>Hover untuk maklumat lanjut</span>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="vision-mission-card">
+              <div class="card-image" style="background-image: url('assets/img/services.jpg');"></div>
+              <div class="card-overlay"></div>
+              <div class="card-content">
+                <div class="card-icon">
+                  <i class="bi bi-bullseye"></i>
+                </div>
+                <h3 class="card-title">Misi Kami</h3>
+                <p class="card-summary">Menyokong dan memajukan kepentingan komuniti perniagaan Melayu Brunei.</p>
+                <div class="card-details">
+                  <ul>
+                    <li><i class="bi bi-check"></i>Menyokong dan memperkasakan usahawan Melayu Brunei</li>
+                    <li><i class="bi bi-check"></i>Menyediakan platform rangkaian perniagaan</li>
+                    <li><i class="bi bi-check"></i>Menganjurkan forum dan dialog</li>
+                    <li><i class="bi bi-check"></i>Mewakili suara komuniti perniagaan</li>
+                    <li><i class="bi bi-check"></i>Menyumbang kepada pembangunan ekonomi</li>
+                  </ul>
+                </div>
+                <div class="hover-hint">
+                  <span>Hover untuk maklumat lanjut</span>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Mission & Vision Section -->
+
+    <!-- History Section -->
+    <section id="history" class="section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Sejarah Kami</h2>
+        <p>Perjalanan DPPMB sejak 1964</p>
+      </div>
+
+      <div class="container">
+        <div class="timeline-container">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-icon">
+                <i class="bi bi-flag"></i>
+              </div>
+              <span class="timeline-year">1964</span>
+              <h4>Penubuhan DPPMB</h4>
+              <p>DPPMB ditubuhkan oleh Yang Dimuliakan Pehin Orang Kaya Ratna Setia Dato Paduka Hj Awg Abdul Hapidz Pehin Orang Kaya Laksmana Hj Awg Abdul Razak sebagai platform untuk menyatukan dan memperkasakan usahawan Melayu Brunei.</p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <span class="timeline-year">1980-2000</span>
+              <h4>Era Perkembangan</h4>
+              <p>Sepanjang dekad, DPPMB terus berkembang dengan menambah program dan perkhidmatan untuk ahli, termasuk World Cafe' Forum yang menjadi salah satu program utama organisasi.</p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-icon">
+                <i class="bi bi-rocket-takeoff"></i>
+              </div>
+              <span class="timeline-year">Hari Ini</span>
+              <h4>Masa Depan Cerah</h4>
+              <p>Kini DPPMB terus berperanan sebagai suara komuniti perniagaan Melayu, bekerjasama dengan kerajaan dan pihak berkepentingan untuk merealisasikan Wawasan Negara.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /History Section -->
+
+    <!-- Programs Section -->
+    <section id="programs" class="section light-background">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Program Utama</h2>
+        <p>Inisiatif dan program yang dijalankan oleh DPPMB</p>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+          <!-- Program Card 1 - World Cafe Forum -->
+          <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="100">
+            <div class="program-card">
+              <div class="program-card-inner">
+                <div class="program-card-front">
+                  <div class="program-bg" style="background-image: url('assets/img/services.jpg');"></div>
+                  <div class="program-content">
+                    <div class="program-icon">
+                      <i class="bi bi-calendar-event"></i>
+                    </div>
+                    <h4>World Cafe' Forum</h4>
+                    <p class="program-teaser">Forum tahunan untuk dialog perniagaan</p>
+                    <div class="flip-hint">
+                      <span>Hover untuk info</span>
+                      <i class="bi bi-arrow-repeat"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="program-card-back">
+                  <h4>World Cafe' Forum</h4>
+                  <p>Forum tahunan di mana ahli komuniti perniagaan mengambil bahagian dalam dialog dengan pelbagai pihak berkepentingan dan mendapat pandangan daripada pakar industri.</p>
+                  <ul class="program-features">
+                    <li><i class="bi bi-check2"></i>Dialog Interaktif</li>
+                    <li><i class="bi bi-check2"></i>Pakar Industri</li>
+                    <li><i class="bi bi-check2"></i>Wawasan Negara</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Program Card 2 - Rangkaian Perniagaan -->
+          <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="200">
+            <div class="program-card">
+              <div class="program-card-inner">
+                <div class="program-card-front">
+                  <div class="program-bg" style="background-image: url('assets/img/about.jpg');"></div>
+                  <div class="program-content">
+                    <div class="program-icon">
+                      <i class="bi bi-people"></i>
+                    </div>
+                    <h4>Rangkaian Perniagaan</h4>
+                    <p class="program-teaser">Menghubungkan usahawan Melayu</p>
+                    <div class="flip-hint">
+                      <span>Hover untuk info</span>
+                      <i class="bi bi-arrow-repeat"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="program-card-back">
+                  <h4>Rangkaian Perniagaan</h4>
+                  <p>Program rangkaian yang menghubungkan usahawan dan peniaga Melayu untuk berkongsi pengalaman dan membina kerjasama.</p>
+                  <ul class="program-features">
+                    <li><i class="bi bi-check2"></i>Perkongsian Pengalaman</li>
+                    <li><i class="bi bi-check2"></i>Kerjasama Strategik</li>
+                    <li><i class="bi bi-check2"></i>Peluang Perniagaan</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Program Card 3 - Pembangunan Kapasiti -->
+          <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-delay="300">
+            <div class="program-card">
+              <div class="program-card-inner">
+                <div class="program-card-front">
+                  <div class="program-bg" style="background-image: url('assets/img/services.jpg');"></div>
+                  <div class="program-content">
+                    <div class="program-icon">
+                      <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <h4>Pembangunan Kapasiti</h4>
+                    <p class="program-teaser">Latihan dan pembangunan kemahiran</p>
+                    <div class="flip-hint">
+                      <span>Hover untuk info</span>
+                      <i class="bi bi-arrow-repeat"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="program-card-back">
+                  <h4>Pembangunan Kapasiti</h4>
+                  <p>Bengkel, seminar, dan program latihan untuk meningkatkan kemahiran dan pengetahuan dalam pengurusan perniagaan.</p>
+                  <ul class="program-features">
+                    <li><i class="bi bi-check2"></i>Bengkel Interaktif</li>
+                    <li><i class="bi bi-check2"></i>Seminar Pakar</li>
+                    <li><i class="bi bi-check2"></i>Sijil Pengiktirafan</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Programs Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">DPPMB</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>Simpang 396-93, Jerudong</p>
+            <p>Negara Brunei Darussalam</p>
+            <p class="mt-3"><strong>Telefon:</strong> <span>+673-2237844</span></p>
+            <p><strong>Emel:</strong> <span>info@dppmb.com.bn</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href="https://www.facebook.com/dppmbrunei"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/dppmbrunei/"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Pautan Berguna</h4>
+          <ul>
+            <li><a href="index.html">Laman Utama</a></li>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="businesses.html">Perniagaan</a></li>
+            <li><a href="contact.html">Hubungi Kami</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Perkhidmatan Kami</h4>
+          <ul>
+            <li><a href="#">Keahlian DPPMB</a></li>
+            <li><a href="#">World Cafe' Forum</a></li>
+            <li><a href="#">Rangkaian Perniagaan</a></li>
+            <li><a href="#">Direktori Ahli</a></li>
+            <li><a href="#">Advokasi</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>Surat Berita Kami</h4>
+          <p>Langgan surat berita kami dan terima berita terkini mengenai aktiviti dan acara DPPMB!</p>
+          <form action="forms/newsletter.php" method="post" class="php-email-form">
+            <div class="newsletter-form"><input type="email" name="email" placeholder="Emel anda"><input type="submit" value="Langgan"></div>
+            <div class="loading">Memuatkan</div>
+            <div class="error-message"></div>
+            <div class="sent-message">Permintaan langganan anda telah dihantar. Terima kasih!</div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Hak Cipta</span> <strong class="px-1 sitename">DPPMB</strong> <span>Hak Cipta Terpelihara</span></p>
+      <div class="credits">
+        Dewan Perniagaan dan Perusahaan Melayu Brunei - Ditubuhkan 1964
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
