@@ -2627,3 +2627,30 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 60%);
   font-size: 14px;
 }
+
+/*--------------------------------------------------------------
+# Business Cards Hover Effect
+--------------------------------------------------------------*/
+.businesses-page .card {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.businesses-page .card .card-img-wrapper {
+  overflow: hidden;
+}
+
+.businesses-page .card .card-img-wrapper img {
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: brightness(0.7);
+}
+
+.businesses-page .card:hover {
+  box-shadow: none;
+}
+
+.businesses-page .card:hover .card-img-wrapper img {
+  transform: scale(1.1);
+  filter: brightness(1);
+}
